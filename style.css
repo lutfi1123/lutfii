@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f2f2f2;
+}
+
+header{
+    background: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav{
+    background: #333;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+.container{
+    width: 95%;
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.biodata-page{
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.biodata-card{
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.biodata-photo{
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.biodata-info{
+    flex: 1;
+    min-width: 320px;
+}
+
+.biodata-info h2{
+    margin-bottom: 12px;
+    color: #0d6efd;
+}
+
+.biodata-table{
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+.biodata-table td{
+    border: 1px solid #ddd;
+    padding: 12px 14px;
+    font-size: 18px;
+}
+
+.biodata-table td:first-child{
+    width: 180px;
+    font-weight: bold;
+    background: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+    .biodata-page {
+        flex-direction: column;
+    }
+
+    .biodata-photo {
+        width: 100%;
+        height: auto;
+        max-height: 320px;
+    }
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.profil{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.foto{
+    width: 270px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.teks{
+    flex: 1;
+}
+
+.teks h2{
+    margin-top: 0;
+    font-size: 36px;
+}
+
+.teks p{
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: justify;
+}
